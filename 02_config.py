@@ -1,3 +1,4 @@
+!pip install -q pytorch-tabnet linformer timm
 import os
 import glob
 import numpy as np
